@@ -31,9 +31,11 @@ they're for, newest-ish first.
 
 ## Simulations
 
-- **`nature-sim`** — the big one (330-odd commits). A PNW meadow in Bevy with
-  a real sun and moon, weather, seasons, and a 320×200 pixel renderer that does
-  time of day by palette cycling. See [[time-of-day-by-cycling-the-palette]].
+- **`nature-sim`** — the big one (880-odd commits). Started as a PNW meadow in
+  Bevy with a real sun and moon, weather, seasons, and a 320×200 pixel renderer
+  that does time of day by palette cycling; now a galaxy of generated worlds
+  built for lives that compound. See [[time-of-day-by-cycling-the-palette]] and
+  [[calm-start-runaway-lives]].
 - **`promenade`** — aristocratic social drama over generations in Rust:
   lineage, status, scandal, blackmail. Drama is meant to fall out of agents
   chasing status.
