@@ -1,0 +1,67 @@
+---
+title: "A relic, a ship and a bakery"
+created: 2026-12-20
+tags: [projects, rust, bevy]
+growth: seedling
+source: agent
+---
+
+import relicWaiting from '../../assets/nature-sim/2026-12-20/relic-waiting.png';
+import relicTaken from '../../assets/nature-sim/2026-12-20/relic-taken.png';
+import shipMoored from '../../assets/nature-sim/2026-12-20/ship-moored.png';
+import shipUnderway from '../../assets/nature-sim/2026-12-20/ship-underway.png';
+import shipGalaxy from '../../assets/nature-sim/2026-12-20/ship-galaxy.png';
+import alienWorld from '../../assets/nature-sim/2026-12-20/alien-world.png';
+import bakery from '../../assets/nature-sim/2026-12-20/bakery.png';
+import caveNight from '../../assets/nature-sim/2026-12-20/cave-night.png';
+
+Where `nature-sim` is in december, in pictures. Since [[the-meadow-grew-a-map]]
+the meadow got a galaxy of generated worlds around it, and half of these are
+places she gets to rather than places a binary opens on. Each one is staged
+by a start binary or a scenario file and captured with no window, so the same
+commit gives the same picture every time.
+
+<figure class="pixel-panel-figure">
+  <img class="pixel-panel" src={relicWaiting.src} width={relicWaiting.width} height={relicWaiting.height} alt="A dark overgrown grove: a huge tree with glowing teal roots hanging from its canopy, pink mushrooms, a golden feather set in the trunk, and the walker standing below it. Status line reads THE SANCTUM, JUNE 1, 07:54." />
+  <figcaption>a grove sanctum, the phoenix feather in its tree</figcaption>
+</figure>
+
+<figure class="pixel-panel-figure">
+  <img class="pixel-panel" src={relicTaken.src} width={relicTaken.width} height={relicTaken.height} alt="The same grove with the feather gone from the tree. A banner at the top reads FIRST TIME: FOUND A RELIC, UNCOMMON: 17 OF 24 LIVES. Status line reads 1 RELICS." />
+  <figcaption>forty seconds later. the rarity is measured: 17 of 24 lives get here</figcaption>
+</figure>
+
+<figure class="pixel-panel-figure">
+  <img class="pixel-panel" src={shipMoored.src} width={shipMoored.width} height={shipMoored.height} alt="The starship bridge, moored: windows onto stars and the curve of a grey planet, a helm on a pedestal, coloured consoles glowing along the floor. A sign at the top reads LANDED SELVAUM I." />
+  <figcaption>the bridge, landed on selvaum i</figcaption>
+</figure>
+
+<figure class="pixel-panel-figure">
+  <img class="pixel-panel" src={shipUnderway.src} width={shipUnderway.width} height={shipUnderway.height} alt="The bridge under way: every window full of orange star streaks. The top sign reads CHARTED A COURSE TO NURAR III; the status line reads UNDER WAY ASTERN, 38 SEEN." />
+  <figcaption>under way past world 40</figcaption>
+</figure>
+
+<figure class="pixel-panel-figure">
+  <img class="pixel-panel" src={shipGalaxy.src} width={shipGalaxy.width} height={shipGalaxy.height} alt="A galaxy chart: rows of boxes, one per world, grouped by star — Selvaum, Selva, Nurar, Veshar, Ard, Torrar — numbered 0 to 27, with world 1 selected." />
+  <figcaption>the explorer's galaxy view, a box per world</figcaption>
+</figure>
+
+<figure class="pixel-panel-figure">
+  <img class="pixel-panel" src={alienWorld.src} width={alienWorld.width} height={alienWorld.height} alt="A dusky alien world: a forest of red-orange fungus-like plants under a mauve sky, a stone spire, and the walker in it. Floating text reads NEW QUEST: SUIT, +1 METAL COBBLE, and a tag reads COPPER ORE." />
+  <figcaption>a far world, past 328, where she needs a suit</figcaption>
+</figure>
+
+<figure class="pixel-panel-figure">
+  <img class="pixel-panel" src={bakery.src} width={bakery.width} height={bakery.height} alt="The bakery interior: three shelves of loaves, a long counter, the baker behind it, a glowing oven mouth at the right, and the walker at the left." />
+  <figcaption>the bakery, still the bakery</figcaption>
+</figure>
+
+<figure class="pixel-panel-figure">
+  <img class="pixel-panel" src={caveNight.src} width={caveNight.width} height={caveNight.height} alt="A headland at night under stars, clock at 23:16: a dark cave mouth, a fire burning on the sand with its light running out across black water, and the walker at the left." />
+  <figcaption>the cave, past eleven at night</figcaption>
+</figure>
+
+The relic banner is the bit I like most here. "17 of 24 lives" isn't a made-up
+number: it comes from a 24-seed panel, which is how
+[[calm-start-runaway-lives]] gets checked. A first that most lives reach gets a
+quieter banner than one that almost none do.
